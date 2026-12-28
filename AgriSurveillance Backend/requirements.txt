@@ -1,0 +1,7 @@
+
+Flask==3.0.3
+opencv-python==4.13.0.92
+numpy==2.4.3
+ultralytics==8.4.30
+firebase-admin==7.3.0
+requests==2.32.5

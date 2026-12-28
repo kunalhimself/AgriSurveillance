@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/card_background"
+    android:padding="14dp"
+    android:gravity="center_vertical"
+    android:layout_marginBottom="8dp">
+
+    <!-- Color dot -->
+    <TextView
+        android:id="@+id/tvHistoryDot"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="●"
+        android:textSize="18sp"
+        android:layout_marginEnd="12dp"/>
+
+    <!-- Type + Time + Date -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvHistoryType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Human"
+            android:textColor="@color/text_white"
+            android:textSize="14sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvHistoryTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10:32 AM — Today"
+            android:textColor="@color/text_grey"
+            android:textSize="12sp"/>
+
+    </LinearLayout>
+
+    <!-- Camera icon -->
+    <TextView
+        android:id="@+id/tvHistoryCamera"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📷"
+        android:textSize="18sp"/>
+
+</LinearLayout>

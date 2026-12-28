@@ -1,0 +1,21 @@
+# Android / Gradle
+**/.gradle/
+**/build/
+**/local.properties
+**/.idea/
+**/*.iml
+
+# Python
+**/__pycache__/
+**/*.py[cod]
+**/venv/
+**/.venv/
+
+# Sensitive files
+**/.env
+**/serviceAccountKey.json
+
+# OS files
+.DS_Store
+Thumbs.db
+

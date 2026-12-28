@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Agri Surveillance</string>
+    <string name="armed">ARMED</string>
+    <string name="disarmed">DISARMED</string>
+    <string name="all_clear">ALL CLEAR</string>
+    <string name="threat_detected">THREAT DETECTED</string>
+    <string name="system_secured">System Secured.\nNo Threats Detected.</string>
+    <string name="start_siren">▶ START SIREN</string>
+    <string name="stop_siren">⏹ STOP SIREN</string>
+    <string name="save_settings">Save Settings</string>
+    <string name="login">LOGIN</string>
+    <string name="register">REGISTER</string>
+    <string name="logout">Logout</string>
+</resources>

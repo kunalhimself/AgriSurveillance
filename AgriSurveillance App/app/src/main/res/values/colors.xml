@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary greens -->
+    <color name="green_primary">#1B5E20</color>
+    <color name="green_accent">#4CAF50</color>
+    <color name="green_bright">#00E676</color>
+    <color name="green_dark">#0A3D0A</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_dark">#0D1F0D</color>
+    <color name="bg_card">#1A2E1A</color>
+    <color name="bg_input">#1E2E1E</color>
+
+    <!-- Alert colors -->
+    <color name="alert_human">#F44336</color>
+    <color name="alert_animal">#FFC107</color>
+    <color name="alert_clear">#4CAF50</color>
+
+    <!-- Text -->
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_grey">#9E9E9E</color>
+    <color name="text_green">#4CAF50</color>
+
+    <!-- Status bar -->
+    <color name="status_bar">#0A3D0A</color>
+</resources>

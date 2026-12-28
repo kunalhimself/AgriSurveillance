@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "544359253003",
+    "project_id": "agrisurveillance-cc699",
+    "storage_bucket": "agrisurveillance-cc699.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:544359253003:android:c440b1bb959ecb2f67f30e",
+        "android_client_info": {
+          "package_name": "com.agri.surveillance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgPviaknk0vqRG-5SXoZCCMV9p6UHR-gw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
